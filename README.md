@@ -39,7 +39,8 @@ while True:
     s.send("Acknowledgement received from the server".encode())
 ```
 ## OUPUT
-<img width="1336" height="768" alt="image" src="https://github.com/user-attachments/assets/2010df27-564d-4e00-8972-d60d0f8f294e" />
+<img width="1215" height="753" alt="image" src="https://github.com/user-attachments/assets/0456cc82-6490-425f-9193-b0789349f154" />
+
 
 ## RESULT
 Thus, python program to perform stop and wait protocol was successfully executed
